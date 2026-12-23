@@ -1,0 +1,26 @@
+.password {
+    width: 240px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-password {
+    position: relative;
+}
+
+.input-password > input {
+    border-radius: 10px;
+}
+
+.input-password > button {
+    background: transparent;
+    position: absolute;
+    left: 130px;
+    width: 20px;
+    height: 20px;
+    border: none;
+
+}
